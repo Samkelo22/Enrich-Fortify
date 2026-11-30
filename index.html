@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enrich Fortify — Interior Design & Décor</title>
+  <meta name="description" content="Enrich Fortify designs and builds interiors: fluted wall panels, stone and marble feature walls, lighting, joinery and full commercial fit-outs.">
+  <link rel="icon" href="assets/img/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>try{if(sessionStorage.getItem("ef-seen"))document.documentElement.classList.add("seen")}catch(e){}</script>
+</head>
+<body class="page-home one-page">
+
+  <!-- Page transition curtain -->
+  <div class="pt" id="pt" aria-hidden="true"><img src="assets/img/logo-mark.png" alt=""></div>
+
+  <!-- First-visit loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/img/logo-mark.png" alt="" class="loader__mark">
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+    <div class="loader__count" id="loaderCount">0</div>
+  </div>
+
+  <div class="progress" id="progress"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span>View</span></div>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" aria-label="Enrich Fortify home">
+      <img src="assets/img/logo-mark.png" alt="">
+      <span>Enrich<br>Fortify</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--ghost nav__cta magnetic">Book a consult <i>↗</i></a>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" id="menu">
+    <nav aria-label="Mobile">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__media">
+        <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-poster.jpg">
+          <source src="assets/video/hero.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero__shade"></div>
+      <div class="hero__content">
+        <p class="hero__kicker reveal-up">Interior design &amp; décor</p>
+        <h1 class="hero__title split">Designed, built<br>and finished — beautifully.</h1>
+        <p class="hero__lead reveal-up">Fluted panels, stone feature walls, brass detail and lighting that makes people stop at the door. We plan it, build it and hand it over ready.</p>
+        <div class="hero__actions reveal-up">
+          <a href="#work" class="btn btn--light magnetic">See our work</a>
+          <a href="#transform" class="link-arrow">Before &amp; after <i>↗</i></a>
+        </div>
+      </div>
+      <a href="#work" class="hero__card reveal-up" data-cursor="View">
+        <div class="hero__card-tags"><span>Salon</span><span>Fit-out</span><span>Lighting</span></div>
+        <p>Latest project<br><strong>Gold &amp; black salon</strong></p>
+        <img src="assets/img/gold-salon.jpg" alt="Black and gold salon interior with fluted panels" loading="eager">
+        <span class="hero__card-arrow">↗</span>
+      </a>
+      <div class="hero__scroll"><span></span>Scroll</div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Fluted wall panels</span><em>✦</em><span>Stone &amp; marble feature walls</span><em>✦</em><span>Brass detailing</span><em>✦</em><span>Lighting design</span><em>✦</em><span>Custom joinery</span><em>✦</em><span>Commercial fit-outs</span><em>✦</em>
+        <span>Fluted wall panels</span><em>✦</em><span>Stone &amp; marble feature walls</span><em>✦</em><span>Brass detailing</span><em>✦</em><span>Lighting design</span><em>✦</em><span>Custom joinery</span><em>✦</em><span>Commercial fit-outs</span><em>✦</em>
+      </div>
+    </div>
+
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Fluted wall panels</span><em>✦</em><span>Stone &amp; marble feature walls</span><em>✦</em><span>Brass detailing</span><em>✦</em><span>Lighting design</span><em>✦</em><span>Custom joinery</span><em>✦</em><span>Commercial fit-outs</span><em>✦</em>
+        <span>Fluted wall panels</span><em>✦</em><span>Stone &amp; marble feature walls</span><em>✦</em><span>Brass detailing</span><em>✦</em><span>Lighting design</span><em>✦</em><span>Custom joinery</span><em>✦</em><span>Commercial fit-outs</span><em>✦</em>
+      </div>
+    </div>
+    <section class="grid-sec">
+      <div class="grid-sec__lines" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="grid-sec__head">
+        <span class="num">01</span>
+        <h2 class="h2 split">Spaces that feel<br>finished, not decorated.</h2>
+      </div>
+      <div class="trio">
+        <figure class="trio__item trio__item--side clip"><img data-speed="0.06" src="assets/img/corridor.jpg" alt="Corridor with dark panels, white stone inlays and brass wall lights" loading="lazy"></figure>
+        <figure class="trio__item trio__item--main clip"><img data-speed="0.1" src="assets/img/sunburst.jpg" alt="Black double door with a gold sunburst inlay" loading="lazy"></figure>
+        <figure class="trio__item trio__item--side clip"><img data-speed="0.06" src="assets/img/feature-wall.jpg" alt="Marble feature wall framed by fluted oak and walnut panels" loading="lazy"></figure>
+      </div>
+      <div class="grid-sec__foot">
+        <p class="reveal-up">Every wall, light and finish is chosen to work together, so the room feels intentional from the moment you walk in.</p>
+        <a href="#about" class="circle-link magnetic" aria-label="About us">↘</a>
+      </div>
+    </section>
+
+
+    <section class="about" id="about">
+      <div class="about__side">
+        <p class="label">About Enrich Fortify</p>
+        <span class="num">02</span>
+      </div>
+      <p class="about__text fill-text">Enrich Fortify designs and builds interiors for salons, studios, academies and homes. From fluted wall panels and stone feature walls to lighting, joinery and furniture, we take a bare room and hand back a space that is ready for its first client.</p>
+    </section>
+
+    <section class="services" id="services">
+      <div class="services__head">
+        <span class="num">03</span>
+        <div>
+          <h2 class="h2 split">Everything your<br>space needs.</h2>
+          <p class="services__intro reveal-up">One team from first sketch to final light fitting. Tap a service to read more.</p>
+        </div>
+      </div>
+      <ul class="svc" id="svcList">
+        <li class="svc__row" data-img="assets/img/salon-mirrors.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">01</span><span class="svc__name">Interior design</span><span class="svc__arrow">↗</span></button>
+          <div class="svc__body"><p>Layouts, finishes and mood boards that match how you work and how you want clients to feel. We plan every wall, light and piece of furniture before anything is built.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/display-wall.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">02</span><span class="svc__name">Wall cladding &amp; fluted panels</span><span class="svc__arrow">↗</span></button>
+          <div class="svc__body"><p>Fluted oak and walnut panels, slatted dividers and textured stone cladding. These add depth, warmth and a premium finish without a full rebuild.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/sunburst.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">03</span><span class="svc__name">Feature walls &amp; brass detail</span><span class="svc__arrow">↗</span></button>
+          <div class="svc__body"><p>Statement pieces people photograph: marble slabs, gold sunburst inlays, brass trims and back-lit display niches.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/corridor.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">04</span><span class="svc__name">Lighting design</span><span class="svc__arrow">↗</span></button>
+          <div class="svc__body"><p>Layered light for mood and for work: wall washers, pendants, linear profiles, LED mirrors and accent strips placed exactly where they count.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/shelving.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">05</span><span class="svc__name">Custom joinery &amp; furniture</span><span class="svc__arrow">↗</span></button>
+          <div class="svc__body"><p>Stations, reception counters, shelving, TV units and storage, built to fit your floor plan to the centimetre.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/academy.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">06</span><span class="svc__name">Commercial fit-outs</span><span class="svc__arrow">↗</span></button>
+          <div class="svc__body"><p>Complete turnkey builds for salons, nail bars, training academies and retail spaces: ceilings, flooring, electrical points, finishes and furniture.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/nail-studio.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">07</span><span class="svc__name">Décor &amp; styling</span><span class="svc__arrow">↗</span></button>
+          <div class="svc__body"><p>Mirrors, art, plants, colour and accent lighting: the final layer that turns a finished room into your room.</p></div>
+        </li>
+      </ul>
+      <div class="svc__float" id="svcFloat" aria-hidden="true"><img src="assets/img/salon-mirrors.jpg" alt=""></div>
+    </section>
+    <section class="work" id="work">
+      <div class="work__sticky">
+        <div class="work__head">
+          <h2 class="h2 split">Elevating everyday<br><span class="indent">spaces through design.</span></h2>
+          <div class="work__nav">
+            <span class="work__count"><b id="workIdx">01</b> / <span id="workTotal">08</span></span>
+            <div class="work__bar"><span id="workBar"></span></div>
+          </div>
+        </div>
+        <div class="work__track" id="workTrack"></div>
+      </div>
+    </section>
+
+    <section class="transform" id="transform">
+      <div class="transform__head">
+        <p class="label">Transformation</p>
+        <h2 class="h2 split">From bare walls<br>to opening day.</h2>
+        <p class="reveal-up">Drag the handle to see one of our salon builds before and after. Same room, same corner.</p>
+      </div>
+      <div class="ba" id="ba">
+        <img src="assets/img/after.jpg" alt="Salon after: walnut panels, arched LED mirrors and styling chairs" class="ba__img">
+        <div class="ba__before"><img src="assets/img/before.jpg" alt="Salon before: bare white walls and construction tools" class="ba__img"></div>
+        <span class="ba__tag ba__tag--l">Before</span>
+        <span class="ba__tag ba__tag--r">After</span>
+        <div class="ba__handle"><span>⟷</span></div>
+        <input type="range" min="0" max="100" value="50" class="ba__range" id="baRange" aria-label="Before and after slider">
+      </div>
+
+
+      <div class="reels">
+        <figure class="reel">
+          <video muted loop playsinline preload="metadata" poster="assets/img/after.jpg"><source src="assets/video/reel-salon.mp4" type="video/mp4"></video>
+          <figcaption><span>Salon build</span>Framing to arched mirrors</figcaption>
+        </figure>
+        <div class="reels__text">
+          <span class="num">04</span>
+          <h3 class="h3 split">Watch it<br>come together.</h3>
+          <p class="reveal-up">Real projects, filmed on site. No renders, no mock-ups: what you see is what we built.</p>
+          <a href="#contact" class="btn btn--light magnetic">Start your project</a>
+        </div>
+        <figure class="reel">
+          <video muted loop playsinline preload="metadata" poster="assets/img/gold-salon.jpg"><source src="assets/video/reel-gold.mp4" type="video/mp4"></video>
+          <figcaption><span>Gold &amp; black salon</span>Before to reveal</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="process">
+      <div class="process__head">
+        <p class="label">How we work</p>
+        <h2 class="h2 split">Four steps.<br>One team.</h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal-up"><span>01</span><h4>Consult</h4><p>We visit the space, listen to how you use it and agree on budget and timing.</p></li>
+        <li class="step reveal-up"><span>02</span><h4>Design</h4><p>Layouts, finishes, lighting and furniture, presented so you can see it before we build.</p></li>
+        <li class="step reveal-up"><span>03</span><h4>Build</h4><p>Our team handles the ceilings, cladding, electrical points, joinery and installation.</p></li>
+        <li class="step reveal-up"><span>04</span><h4>Handover</h4><p>Styled, cleaned and ready for business, with a final walkthrough together.</p></li>
+      </ol>
+    </section>
+
+
+    <section class="contact-hero" id="contact">
+      <p class="label reveal-up">Contact</p>
+      <h2 class="page-hero__title split">Let's build<br>your space.</h2>
+    </section>
+    <section class="outro__grid">
+      <div>
+        <p class="outro__lead reveal-up">Tell us about your space. Salon, studio, office or home, we'll come back to you with ideas and a quote.</p>
+        <ul class="contact-list reveal-up" id="contactList"></ul>
+      </div>
+      <form class="form reveal-up" id="form" novalidate>
+        <div class="field"><input id="fName" name="name" required placeholder=" " autocomplete="name"><label for="fName">Your name</label></div>
+        <div class="field"><input id="fContact" name="contact" required placeholder=" " autocomplete="email"><label for="fContact">Email or phone</label></div>
+        <div class="field">
+          <select id="fType" name="type" required>
+            <option value="" selected disabled hidden></option>
+            <option>Salon / beauty</option><option>Nail bar</option><option>Academy / training</option><option>Office / retail</option><option>Home</option><option>Something else</option>
+          </select><label for="fType">Type of space</label>
+        </div>
+        <div class="field"><textarea id="fMsg" name="message" rows="3" placeholder=" "></textarea><label for="fMsg">Tell us about the project</label></div>
+        <button class="btn btn--light magnetic" type="submit">Send enquiry <i>↗</i></button>
+        <p class="form__note" id="formNote" role="status"></p>
+      </form>
+    </section>
+
+    <section class="location" id="location">
+      <div class="location__info">
+        <p class="label reveal-up">Visit us</p>
+        <h2 class="h2 split">Find us in<br>Silvertondale.</h2>
+        <address class="location__address reveal-up" id="locAddress"></address>
+        <div class="location__actions reveal-up">
+          <a class="btn btn--light magnetic" id="locDirections" href="#" target="_blank" rel="noopener">Get directions <i>↗</i></a>
+          <a class="link-arrow" id="locCall" href="#">Call us <i>↗</i></a>
+        </div>
+      </div>
+      <div class="location__map clip">
+        <a class="location__fallback" id="locFallbackLink" href="#" target="_blank" rel="noopener" data-cursor="Map">
+          <span class="location__pin"><img src="assets/img/logo-mark.png" alt=""></span>
+          <p id="locFallback"></p>
+          <span class="link-arrow">Open in Google Maps <i>↗</i></span>
+        </a>
+        <iframe id="locMap" title="Map showing Enrich Fortify's location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <div class="wordmark" aria-hidden="true"><span class="wordmark__text">ENRICH FORTIFY</span></div>
+    <div class="outro__banner clip"><img data-speed="0.08" src="assets/img/hall.jpg" alt="Dark panelled hallway with brass trims and round ceiling lights" loading="lazy"></div>
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" id="lbClose" aria-label="Close">✕</button>
+      <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous">←</button>
+      <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+      <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next">→</button>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#top" class="nav__logo"><img src="assets/img/logo-mark.png" alt=""><span>Enrich<br>Fortify</span></a>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="footer__social" id="social"></div>
+    <div class="footer__contact" id="footerContact"></div>
+    <p class="footer__legal">© <span id="year"></span> Enrich Fortify Real Estates. Interior design &amp; décor.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
