@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work — Enrich Fortify</title>
+  <meta name="description" content="Projects by Enrich Fortify: salons, nail studios, academies, feature walls and lighting.">
+  <link rel="icon" href="assets/img/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>try{if(sessionStorage.getItem("ef-seen"))document.documentElement.classList.add("seen")}catch(e){}</script>
+</head>
+<body class="page-work">
+
+  <!-- Page transition curtain -->
+  <div class="pt" id="pt" aria-hidden="true"><img src="assets/img/logo-mark.png" alt=""></div>
+
+  <!-- First-visit loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/img/logo-mark.png" alt="" class="loader__mark">
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+    <div class="loader__count" id="loaderCount">0</div>
+  </div>
+
+  <div class="progress" id="progress"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span>View</span></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo" aria-label="Enrich Fortify home">
+      <img src="assets/img/logo-mark.png" alt="">
+      <span>Enrich<br>Fortify</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn--ghost nav__cta magnetic">Book a consult <i><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></i></a>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" id="menu">
+    <nav aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <section class="page-hero">
+      <div class="page-hero__text">
+        <p class="label reveal-up">Our work</p>
+        <h1 class="page-hero__title split">Real spaces,<br>really built.</h1>
+        <p class="page-hero__lead reveal-up">Every photo here is a project our team designed and built. Click any project to see it larger.</p>
+      </div>
+      <figure class="page-hero__img clip"><img data-speed="0.08" src="assets/img/gold-salon.jpg" alt="Black and gold salon with fluted panels and LED mirrors"></figure>
+    </section>
+
+    <section class="work" id="work">
+      <div class="work__sticky">
+        <div class="work__head">
+          <h2 class="h2 split">Elevating everyday<br><span class="indent">spaces through design.</span></h2>
+          <div class="work__nav">
+            <span class="work__count"><b id="workIdx">01</b> / <span id="workTotal">08</span></span>
+            <div class="work__bar"><span id="workBar"></span></div>
+          </div>
+        </div>
+        <div class="work__track" id="workTrack"></div>
+      </div>
+    </section>
+
+    <section class="transform" id="transform">
+      <div class="transform__head">
+        <p class="label">Transformation</p>
+        <h2 class="h2 split">From bare walls<br>to opening day.</h2>
+        <p class="reveal-up">Drag the handle to see one of our salon builds before and after. Same room, same corner.</p>
+      </div>
+      <div class="ba" id="ba">
+        <img src="assets/img/after.jpg" alt="Salon after: walnut panels, arched LED mirrors and styling chairs" class="ba__img">
+        <div class="ba__before"><img src="assets/img/before.jpg" alt="Salon before: bare white walls and construction tools" class="ba__img"></div>
+        <span class="ba__tag ba__tag--l">Before</span>
+        <span class="ba__tag ba__tag--r">After</span>
+        <div class="ba__handle"><span><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h12M5 5 2 8l3 3M11 5l3 3-3 3"/></svg></span></div>
+        <input type="range" min="0" max="100" value="50" class="ba__range" id="baRange" aria-label="Before and after slider">
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" id="lbClose" aria-label="Close"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 4l8 8M12 4 4 12"/></svg></button>
+      <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13 8H3M7 4 3 8l4 4"/></svg></button>
+      <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+      <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+    </div>
+
+    <section class="cta">
+      <div class="wordmark" aria-hidden="true"><span class="wordmark__text">ENRICH FORTIFY</span></div>
+      <div class="cta__row">
+        <h2 class="h2 split">Inspired interiors,<br>delivered.</h2>
+        <div class="cta__side">
+          <p class="reveal-up">Salon, studio, office or home: tell us about your space and we'll come back with ideas and a quote.</p>
+          <a href="contact.html" class="btn btn--light magnetic">Start your project <i><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="nav__logo"><img src="assets/img/logo-mark.png" alt=""><span>Enrich<br>Fortify</span></a>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer__social" id="social"></div>
+    <div class="footer__contact" id="footerContact"></div>
+    <p class="footer__legal">© <span id="year"></span> Enrich Fortify Real Estates. Interior design &amp; décor.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

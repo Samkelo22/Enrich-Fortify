@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Enrich Fortify</title>
+  <meta name="description" content="About Enrich Fortify: an interior design and décor team that plans, builds and finishes spaces.">
+  <link rel="icon" href="assets/img/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>try{if(sessionStorage.getItem("ef-seen"))document.documentElement.classList.add("seen")}catch(e){}</script>
+</head>
+<body class="page-about">
+
+  <!-- Page transition curtain -->
+  <div class="pt" id="pt" aria-hidden="true"><img src="assets/img/logo-mark.png" alt=""></div>
+
+  <!-- First-visit loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/img/logo-mark.png" alt="" class="loader__mark">
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+    <div class="loader__count" id="loaderCount">0</div>
+  </div>
+
+  <div class="progress" id="progress"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span>View</span></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo" aria-label="Enrich Fortify home">
+      <img src="assets/img/logo-mark.png" alt="">
+      <span>Enrich<br>Fortify</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn--ghost nav__cta magnetic">Book a consult <i><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></i></a>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" id="menu">
+    <nav aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <section class="page-hero">
+      <div class="page-hero__text">
+        <p class="label reveal-up">About us</p>
+        <h1 class="page-hero__title split">We turn bare rooms<br>into finished spaces.</h1>
+        <p class="page-hero__lead reveal-up">Enrich Fortify is an interior design and décor team. We handle the whole job, from the first idea to the last light fitting.</p>
+      </div>
+      <figure class="page-hero__img clip"><img data-speed="0.08" src="assets/img/sunburst.jpg" alt="Black double door with a gold sunburst inlay"></figure>
+    </section>
+
+    <section class="about">
+      <div class="about__side">
+        <p class="label">Who we are</p>
+        <span class="num">01</span>
+      </div>
+      <p class="about__text fill-text">Enrich Fortify designs and builds interiors for salons, studios, academies and homes. From fluted wall panels and stone feature walls to lighting, joinery and furniture, we take a bare room and hand back a space that is ready for its first client.</p>
+    </section>
+
+    <section class="grid-sec">
+      <div class="grid-sec__lines" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="grid-sec__head">
+        <span class="num">02</span>
+        <h2 class="h2 split">Texture, light<br>and warm materials.</h2>
+      </div>
+      <div class="trio">
+        <figure class="trio__item trio__item--side clip"><img data-speed="0.06" src="assets/img/display-wall.jpg" alt="Display wall with gold shelving and slatted panels" loading="lazy"></figure>
+        <figure class="trio__item trio__item--main clip"><img data-speed="0.1" src="assets/img/salon-mirrors.jpg" alt="Salon with sunburst mirrors and leather chairs" loading="lazy"></figure>
+        <figure class="trio__item trio__item--side clip"><img data-speed="0.06" src="assets/img/corridor.jpg" alt="Corridor with stone inlays and brass wall lights" loading="lazy"></figure>
+      </div>
+      <div class="values">
+        <div class="value reveal-up"><h4>Built, not just drawn</h4><p>Our team designs the space and builds it too, so what you approve is what you get.</p></div>
+        <div class="value reveal-up"><h4>Details that last</h4><p>Brass trims, stone, solid joinery and good lighting, chosen to look good on day one and year five.</p></div>
+        <div class="value reveal-up"><h4>Made for business</h4><p>Salons, nail bars and academies need flow, storage and power points in the right places. We plan for that first.</p></div>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="process__head">
+        <p class="label">How we work</p>
+        <h2 class="h2 split">Four steps.<br>One team.</h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal-up"><span>01</span><h4>Consult</h4><p>We visit the space, listen to how you use it and agree on budget and timing.</p></li>
+        <li class="step reveal-up"><span>02</span><h4>Design</h4><p>Layouts, finishes, lighting and furniture, presented so you can see it before we build.</p></li>
+        <li class="step reveal-up"><span>03</span><h4>Build</h4><p>Our team handles the ceilings, cladding, electrical points, joinery and installation.</p></li>
+        <li class="step reveal-up"><span>04</span><h4>Handover</h4><p>Styled, cleaned and ready for business, with a final walkthrough together.</p></li>
+      </ol>
+    </section>
+
+    <section class="cta">
+      <div class="wordmark" aria-hidden="true"><span class="wordmark__text">ENRICH FORTIFY</span></div>
+      <div class="cta__row">
+        <h2 class="h2 split">Inspired interiors,<br>delivered.</h2>
+        <div class="cta__side">
+          <p class="reveal-up">Salon, studio, office or home: tell us about your space and we'll come back with ideas and a quote.</p>
+          <a href="contact.html" class="btn btn--light magnetic">Start your project <i><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="nav__logo"><img src="assets/img/logo-mark.png" alt=""><span>Enrich<br>Fortify</span></a>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer__social" id="social"></div>
+    <div class="footer__contact" id="footerContact"></div>
+    <p class="footer__legal">© <span id="year"></span> Enrich Fortify Real Estates. Interior design &amp; décor.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

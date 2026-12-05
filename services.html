@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services — Enrich Fortify</title>
+  <meta name="description" content="Interior design, wall cladding, feature walls, lighting, custom joinery, commercial fit-outs and décor.">
+  <link rel="icon" href="assets/img/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>try{if(sessionStorage.getItem("ef-seen"))document.documentElement.classList.add("seen")}catch(e){}</script>
+</head>
+<body class="page-services">
+
+  <!-- Page transition curtain -->
+  <div class="pt" id="pt" aria-hidden="true"><img src="assets/img/logo-mark.png" alt=""></div>
+
+  <!-- First-visit loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/img/logo-mark.png" alt="" class="loader__mark">
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+    <div class="loader__count" id="loaderCount">0</div>
+  </div>
+
+  <div class="progress" id="progress"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span>View</span></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo" aria-label="Enrich Fortify home">
+      <img src="assets/img/logo-mark.png" alt="">
+      <span>Enrich<br>Fortify</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn--ghost nav__cta magnetic">Book a consult <i><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></i></a>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" id="menu">
+    <nav aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <section class="page-hero">
+      <div class="page-hero__text">
+        <p class="label reveal-up">Services</p>
+        <h1 class="page-hero__title split">Everything your<br>space needs.</h1>
+        <p class="page-hero__lead reveal-up">One team from first sketch to final light fitting. Pick one service or hand us the whole project.</p>
+      </div>
+      <figure class="page-hero__img clip"><img data-speed="0.08" src="assets/img/display-wall.jpg" alt="Display wall with gold shelving and dark slatted panels"></figure>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Fluted wall panels</span><em class="dot"></em><span>Stone &amp; marble feature walls</span><em class="dot"></em><span>Brass detailing</span><em class="dot"></em><span>Lighting design</span><em class="dot"></em><span>Custom joinery</span><em class="dot"></em><span>Commercial fit-outs</span><em class="dot"></em>
+        <span>Fluted wall panels</span><em class="dot"></em><span>Stone &amp; marble feature walls</span><em class="dot"></em><span>Brass detailing</span><em class="dot"></em><span>Lighting design</span><em class="dot"></em><span>Custom joinery</span><em class="dot"></em><span>Commercial fit-outs</span><em class="dot"></em>
+      </div>
+    </div>
+
+    <section class="services">
+      <div class="services__head">
+        <span class="num">01</span>
+        <div>
+          <h2 class="h2 split">What we do.</h2>
+          <p class="services__intro reveal-up">Tap a service to read more.</p>
+        </div>
+      </div>
+      <ul class="svc" id="svcList">
+        <li class="svc__row" data-img="assets/img/salon-mirrors.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">01</span><span class="svc__name">Interior design</span><span class="svc__arrow"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
+          <div class="svc__body"><p>Layouts, finishes and mood boards that match how you work and how you want clients to feel. We plan every wall, light and piece of furniture before anything is built.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/display-wall.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">02</span><span class="svc__name">Wall cladding &amp; fluted panels</span><span class="svc__arrow"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
+          <div class="svc__body"><p>Fluted oak and walnut panels, slatted dividers and textured stone cladding. These add depth, warmth and a premium finish without a full rebuild.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/sunburst.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">03</span><span class="svc__name">Feature walls &amp; brass detail</span><span class="svc__arrow"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
+          <div class="svc__body"><p>Statement pieces people photograph: marble slabs, gold sunburst inlays, brass trims and back-lit display niches.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/corridor.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">04</span><span class="svc__name">Lighting design</span><span class="svc__arrow"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
+          <div class="svc__body"><p>Layered light for mood and for work: wall washers, pendants, linear profiles, LED mirrors and accent strips placed exactly where they count.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/shelving.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">05</span><span class="svc__name">Custom joinery &amp; furniture</span><span class="svc__arrow"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
+          <div class="svc__body"><p>Stations, reception counters, shelving, TV units and storage, built to fit your floor plan to the centimetre.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/academy.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">06</span><span class="svc__name">Commercial fit-outs</span><span class="svc__arrow"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
+          <div class="svc__body"><p>Complete turnkey builds for salons, nail bars, training academies and retail spaces: ceilings, flooring, electrical points, finishes and furniture.</p></div>
+        </li>
+        <li class="svc__row" data-img="assets/img/nail-studio.jpg">
+          <button class="svc__btn" aria-expanded="false"><span class="svc__no">07</span><span class="svc__name">Décor &amp; styling</span><span class="svc__arrow"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
+          <div class="svc__body"><p>Mirrors, art, plants, colour and accent lighting: the final layer that turns a finished room into your room.</p></div>
+        </li>
+      </ul>
+      <div class="svc__float" id="svcFloat" aria-hidden="true"><img src="assets/img/salon-mirrors.jpg" alt=""></div>
+    </section>
+
+    <section class="transform">
+      <div class="reels">
+        <figure class="reel">
+          <video muted loop playsinline preload="metadata" poster="assets/img/after.jpg"><source src="assets/video/reel-salon.mp4" type="video/mp4"></video>
+          <figcaption><span>Salon build</span>Framing to arched mirrors</figcaption>
+        </figure>
+        <div class="reels__text">
+          <span class="num">02</span>
+          <h3 class="h3 split">Watch it<br>come together.</h3>
+          <p class="reveal-up">Real projects, filmed on site. No renders, no mock-ups: what you see is what we built.</p>
+          <a href="work.html" class="btn btn--light magnetic">See all projects</a>
+        </div>
+        <figure class="reel">
+          <video muted loop playsinline preload="metadata" poster="assets/img/gold-salon.jpg"><source src="assets/video/reel-gold.mp4" type="video/mp4"></video>
+          <figcaption><span>Gold &amp; black salon</span>Before to reveal</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wordmark" aria-hidden="true"><span class="wordmark__text">ENRICH FORTIFY</span></div>
+      <div class="cta__row">
+        <h2 class="h2 split">Inspired interiors,<br>delivered.</h2>
+        <div class="cta__side">
+          <p class="reveal-up">Salon, studio, office or home: tell us about your space and we'll come back with ideas and a quote.</p>
+          <a href="contact.html" class="btn btn--light magnetic">Start your project <i><svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="nav__logo"><img src="assets/img/logo-mark.png" alt=""><span>Enrich<br>Fortify</span></a>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="footer__social" id="social"></div>
+    <div class="footer__contact" id="footerContact"></div>
+    <p class="footer__legal">© <span id="year"></span> Enrich Fortify Real Estates. Interior design &amp; décor.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
