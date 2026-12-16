@@ -6,7 +6,7 @@
   // ---- 1. Your details (leave a value empty "" to hide it) ----
   const CONFIG = {
     web3formsKey: "",                           // PASTE your Web3Forms access key here (free at web3forms.com) — enquiries then arrive by email
-    email: "enrichfortify@gmail.com",           // enquiries from the form are sent here
+    email: "enrichfortifyy@gmail.com",           // enquiries from the form are sent here
     phone: "012 023 4960",
     whatsapp: "",                               // digits only, e.g. "27820000000" (form opens WhatsApp)
     address: "47 Conveyor Road, Silvertondale",
@@ -485,8 +485,12 @@
               throw new Error(res.message || "failed");
             }
           })
-          .catch(() => {
-            note.textContent = `Sorry, your enquiry couldn't be sent right now. Please call us on ${CONFIG.phone} or email ${CONFIG.email}.`;
+          .catch(err => {
+            console.warn("Enquiry not sent:", err && err.message);
+            const why = /activat/i.test(err && err.message || "")
+              ? " (The form still needs to be activated: check the enrichfortifyy@gmail.com inbox for the FormSubmit email.)"
+              : "";
+            note.textContent = `Sorry, your enquiry couldn't be sent right now. Please call us on ${CONFIG.phone} or email ${CONFIG.email}.${why}`;
           })
           .finally(() => { btn.disabled = false; });
       } else if (CONFIG.whatsapp) {
