@@ -5,7 +5,8 @@
 {
   // ---- 1. Your details (leave a value empty "" to hide it) ----
   const CONFIG = {
-    email: "",                                  // e.g. "info@enrichfortify.co.za" (form opens an email to this address)
+    web3formsKey: "",                           // PASTE your Web3Forms access key here (free at web3forms.com) — enquiries then arrive by email
+    email: "enrichfortify@gmail.com",           // enquiries from the form are sent here
     phone: "012 023 4960",
     whatsapp: "",                               // digits only, e.g. "27820000000" (form opens WhatsApp)
     address: "47 Conveyor Road, Silvertondale",
@@ -426,9 +427,68 @@
 
       const d = Object.fromEntries(new FormData(form));
       const body = `Name: ${d.name}\nContact: ${d.contact}\nSpace: ${d.type}\n\n${d.message || ""}`;
-      if (CONFIG.email) {
-        location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("New project enquiry — " + d.type)}&body=${encodeURIComponent(body)}`;
-        note.textContent = "Your email app should open with the enquiry ready to send.";
+      const btn = form.querySelector("button[type=submit]");
+
+      if (CONFIG.web3formsKey) {
+        // Sends the enquiry straight to the company's inbox (no email app needed)
+        btn.disabled = true;
+        note.textContent = "Sending…";
+        fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            access_key: CONFIG.web3formsKey,
+            subject: "New website enquiry — " + d.type,
+            from_name: "Enrich Fortify website",
+            name: d.name,
+            contact: d.contact,
+            type_of_space: d.type,
+            message: d.message || "(no message)"
+          })
+        })
+          .then(r => r.json())
+          .then(res => {
+            if (res.success) {
+              form.reset();
+              note.textContent = `Thank you, ${d.name}. Your enquiry has been sent and we'll be in touch soon.`;
+            } else {
+              throw new Error(res.message || "failed");
+            }
+          })
+          .catch(() => {
+            note.textContent = `Sorry, your enquiry couldn't be sent right now. Please call us on ${CONFIG.phone}.`;
+          })
+          .finally(() => { btn.disabled = false; });
+      } else if (CONFIG.email) {
+        // Sends the enquiry straight to CONFIG.email through FormSubmit (free, no sign-up)
+        btn.disabled = true;
+        note.textContent = "Sending…";
+        fetch("https://formsubmit.co/ajax/" + encodeURIComponent(CONFIG.email), {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            _subject: "New website enquiry — " + d.type,
+            _template: "table",
+            _captcha: "false",
+            Name: d.name,
+            "Email or phone": d.contact,
+            "Type of space": d.type,
+            Message: d.message || "(no message)"
+          })
+        })
+          .then(r => r.json())
+          .then(res => {
+            if (String(res.success) === "true") {
+              form.reset();
+              note.textContent = `Thank you, ${d.name}. Your enquiry has been sent and we'll be in touch soon.`;
+            } else {
+              throw new Error(res.message || "failed");
+            }
+          })
+          .catch(() => {
+            note.textContent = `Sorry, your enquiry couldn't be sent right now. Please call us on ${CONFIG.phone} or email ${CONFIG.email}.`;
+          })
+          .finally(() => { btn.disabled = false; });
       } else if (CONFIG.whatsapp) {
         window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(body)}`, "_blank");
         note.textContent = "WhatsApp should open with your enquiry ready to send.";
